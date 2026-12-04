@@ -1,0 +1,12 @@
+{
+  "name": "food-business-pack",
+  "version": "1.0.0",
+  "description": "Food Business Pack",
+  "mcpServers": {
+    "food-business-pack": {
+      "httpUrl": "https://food-business-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
