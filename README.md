@@ -1,5 +1,7 @@
 # Food Business Pack
 
+[![Food Business Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/food-business-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/food-business-pack)
+
 Free tools, with live Food Standards Agency, planning, crime and Companies House lookups, that a UK food business's AI assistant uses: your hygiene rating and scores explained with the fix and the re-rating route, rivals nearby, a premises check before a lease or a flue, menu pricing to a target GP with yield and VAT, catering quotes with a deposit, plain words rules from allergens to the tipping law, and checklists.
 
 **Endpoint:** `https://food-business-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)

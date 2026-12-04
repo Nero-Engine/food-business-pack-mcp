@@ -1,7 +1,7 @@
 {
   "name": "food-business-pack",
-  "version": "1.0.0",
-  "description": "Food Business Pack",
+  "version": "1.1.0",
+  "description": "Live UK food hygiene rating, premises and company checks, menu GP pricing and catering quotes",
   "mcpServers": {
     "food-business-pack": {
       "httpUrl": "https://food-business-pack.nerolabs.workers.dev/mcp",
